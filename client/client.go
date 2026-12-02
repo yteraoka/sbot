@@ -16,11 +16,12 @@ import (
 )
 
 const (
-	apiBaseURL = "https://api.switch-bot.com"
+	defaultAPIBaseURL = "https://api.switch-bot.com"
 )
 
 // Client is a client for the SwitchBot API.
 type Client struct {
+	baseURL    string
 	token      string
 	secret     string
 	httpClient *http.Client
@@ -29,6 +30,7 @@ type Client struct {
 // NewClient creates a new SwitchBot API client.
 func NewClient(token, secret string) *Client {
 	return &Client{
+		baseURL:    defaultAPIBaseURL,
 		token:      token,
 		secret:     secret,
 		httpClient: &http.Client{Timeout: 10 * time.Second},
@@ -60,7 +62,7 @@ func (c *Client) newAuthHeaders() AuthHeaders {
 }
 
 func (c *Client) newRequest(method, path string, body io.Reader) (*http.Request, error) {
-	url := apiBaseURL + path
+	url := c.baseURL + path
 	req, err := http.NewRequest(method, url, body)
 	if err != nil {
 		return nil, err
