@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.13](https://github.com/yteraoka/sbot/compare/v0.0.12...v0.0.13) - 2026-12-08
+
+- chore(deps): update jdx/mise-action action to v5.4.0 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/91
+- chore(deps): update jdx/mise-action action to v5.5.0 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/93
+
 ## [v0.0.12](https://github.com/yteraoka/sbot/compare/v0.0.11...v0.0.12) - 2026-12-02
 
 - chore(deps): update jdx/mise-action action to v5.2.2 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/77
