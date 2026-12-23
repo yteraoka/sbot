@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Set up mise
-        uses: jdx/mise-action@v5.6.1
+        uses: jdx/mise-action@v5.6.2
       - name: Run tests
         run: go test -race -coverprofile=coverage.out ./...
       - name: Show coverage
