@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.0.14](https://github.com/yteraoka/sbot/compare/v0.0.13...v0.0.14) - 2026-12-26
+
+- chore(deps): update jdx/mise-action action to v5.6.1 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/97
+- chore(deps): update jdx/mise-action action to v5.6.2 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/99
+- chore(deps): update songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/100
+- chore(deps): update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/101
+
 ## [v0.0.13](https://github.com/yteraoka/sbot/compare/v0.0.12...v0.0.13) - 2026-12-15
 
 - chore(deps): update jdx/mise-action action to v5.4.0 by @renovate[bot] in https://github.com/yteraoka/sbot/pull/91
